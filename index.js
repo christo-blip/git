@@ -1,5 +1,4 @@
-Console.log("git welcomes you")
-
-for (let i = 0; i < 5; i++) {
-    Console.log("Bug    Report"); 
+Console.log("git welcomes you to git  playlist");
+for(var i=0; i<10; i++){
+    Console.log(i+"Sample git");
 }
